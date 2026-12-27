@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="195" viewBox="0 0 460 195" role="img" aria-label="m4x-H4xx0r GitHub Stats">
+  <rect width="460" height="195" rx="10" fill="#1c1917" />
+  <text x="24" y="38" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">m4x-H4xx0r's GitHub Stats</text>
+  <g fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="14">
+    <text x="24" y="74"><tspan fill="#0891b2" font-weight="700">★</tspan> Total Stars Earned: <tspan font-weight="700">0</tspan></text>
+    <text x="24" y="102"><tspan fill="#0891b2" font-weight="700">●</tspan> Total Commits (1y): <tspan font-weight="700">46</tspan></text>
+    <text x="24" y="130"><tspan fill="#0891b2" font-weight="700">⇄</tspan> Total PRs: <tspan font-weight="700">20</tspan></text>
+    <text x="24" y="158"><tspan fill="#0891b2" font-weight="700">!</tspan> Total Issues: <tspan font-weight="700">1</tspan></text>
+    <text x="24" y="182" fill="#a8a29e" font-size="12">Contributions (past year): 71</text>
+  </g>
+</svg>
